@@ -2,7 +2,7 @@ curl -v -s 'http://localhost:8080/rest/testanswer?question=What%20is%20my%20favo
 
 Trying ::1...
 Connected to localhost (::1) port 8080 (#0)
-> GET /rest/testanswer?question=What is my favourite show right now?&answer=Wentworth HTTP/1.1
+\> GET /rest/testanswer?question=What is my favourite show right now?&answer=Wentworth HTTP/1.1
 > Host: localhost:8080
 > User-Agent: curl/7.43.0
 > Accept: */*
