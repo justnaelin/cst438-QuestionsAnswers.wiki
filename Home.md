@@ -2,16 +2,16 @@ curl -v -s 'http://localhost:8080/rest/testanswer?question=What%20is%20my%20favo
 
 Trying ::1...
 Connected to localhost (::1) port 8080 (#0)
-\> GET /rest/testanswer?question=What is my favourite show right now?&answer=Wentworth HTTP/1.1
-> Host: localhost:8080
-> User-Agent: curl/7.43.0
-> Accept: */*
-> 
-< HTTP/1.1 400 Unknown Version
-< Content-Length: 0
-< Connection: close
-< Server: Jetty(9.3.11.v20160721)
-< 
+GET /rest/testanswer?question=What is my favourite show right now?&answer=Wentworth HTTP/1.1
+Host: localhost:8080
+User-Agent: curl/7.43.0
+Accept: */*
+ 
+HTTP/1.1 400 Unknown Version
+Content-Length: 0
+Connection: close
+Server: Jetty(9.3.11.v20160721)
+ 
 Closing connection 0
 Naelins-MBP:cst438-QuestionsAnswers naelin$ curl -v -s 'http://localhost:8080/rest/testanswer?question=What%20is%20my%20favourite%20show?&answer=Wentworth'
 
